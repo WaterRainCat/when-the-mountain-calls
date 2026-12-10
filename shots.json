@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.png", "query": "?shot=cover&seed=20261211" },
+  { "name": "2-quest.png", "query": "?shot=quest&seed=20261211" },
+  { "name": "3-return.png", "query": "?shot=return&seed=20261211" },
+  { "name": "4-end.png", "query": "?shot=end&seed=20261211" }
+]
